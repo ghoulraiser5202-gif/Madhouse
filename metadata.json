@@ -1,0 +1,6 @@
+{
+  "name": "MADHOUSE Live Streaming Platform",
+  "description": "Where Live Entertainment Lives. Next-generation creator-first interactive live streaming platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #7C3AED;
+  --color-brand-secondary: #A855F7;
+  --color-brand-accent: #EC4899;
+  --color-brand-highlight: #22D3EE;
+  
+  --color-bg-dark: #06070B;
+  --color-bg-card: #11131A;
+  --color-bg-surface: #171A23;
+  
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #B7BED0;
+  
+  --color-brand-success: #10B981;
+  --color-brand-warning: #F59E0B;
+  --color-brand-danger: #EF4444;
+
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Sora', 'Space Grotesk', system-ui, sans-serif;
+  --font-heading: 'Space Grotesk', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --animate-fade-in: fade-in 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  --animate-slide-up: slide-up 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  --animate-pulse-glow: pulse-glow 2s infinite alternate;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: scale(0.97); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse-glow {
+  from { box-shadow: 0 0 10px rgba(124, 58, 237, 0.1); }
+  to { box-shadow: 0 0 25px rgba(124, 58, 237, 0.35); }
+}
+
+@layer base {
+  body {
+    background-color: #06070B;
+    color: #FFFFFF;
+    font-family: 'Inter', system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom Slick Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #06070B;
+}
+::-webkit-scrollbar-thumb {
+  background: #232635;
+  border-radius: 99px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #7C3AED;
+}
+
+/* Custom Grid Matrix Pattern Background for premium tech SaaS look */
+.bg-grid-pattern {
+  background-size: 40px 40px;
+  background-image: linear-gradient(to right, rgba(124, 58, 237, 0.05) 1px, transparent 1px),
+                    linear-gradient(to bottom, rgba(124, 58, 237, 0.05) 1px, transparent 1px);
+}
+
+/* Micro font helpers */
+.text-xxs {
+  font-size: 0.6875rem;
+}
+.text-xxxs {
+  font-size: 0.625rem;
+}
+
+/* Utility scales for canvas/player ratios */
+.aspect-video {
+  aspect-ratio: 16 / 9;
+}
+
+.scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+.scrollbar::-webkit-scrollbar-thumb {
+  background: #2D3142;
+  border-radius: 2px;
+}
+.scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #A855F7;
+}
+
+/* Scale effects */
+.hover\:scale-104:hover {
+  transform: scale(1.04);
+}
+.hover\:scale-105:hover {
+  transform: scale(1.05);
+}
